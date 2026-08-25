@@ -33,7 +33,7 @@ Not an agency site and not a resume — a builder's lab with 15+ years of shippe
 Content structure (confirmed):
 
 1. **Intro/About** — 34labs, Toni Prada, Madrid, Android apps since 2010 (born as *androideapp*), now data & AI. Links: GitHub (toniprada), X (@toniprad), email.
-2. **Current** — Radios de España (`es.androideapp.radioEsp`): 3M+ downloads, ~4.6★, since 2010, Android Auto. Play link + screenshot.
+2. **Current** — Radios de España (`es.androideapp.radioEsp`): 3M+ downloads, ~4.6★, since 2010. Play link + screenshot.
 3. **In the lab** (stealth) — exactly two teaser cards, deliberately vague, no links, "in the lab" status: "Real estate intelligence" and "Kids development". Do not reveal names, domains, or details (internally: Pisofax/inmobilai.es and asombrarse.com).
 4. **The archive** (deprecated) — LocaFM (~2012–2018, official app for Spain's leading electronic-music radio, 20+ channels, handed over to the station); MoebiusMusic (multimedia web hub for the Moebius parties, domain now offline); Research on sharing economy & trust (promo: "What does your Twitter profile tell about your trustworthiness? Crawling social media traces to link sharing-economy reputation with social profiles" — links to GSI UPM publication and the wallapopy GitHub repo).
 5. **Footer** — contact, GitHub, X; privacy pages unlinked from main flow.
