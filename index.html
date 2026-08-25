@@ -11,7 +11,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>34labs — the personal lab of Toni Prada</title>
-  <meta name="description" content="34labs is the personal lab of Toni Prada: Android apps since 2010 — home of Radios de España — now exploring what AI makes possible.">
+  <meta name="description" content="34labs is the personal lab of Toni Prada: Android apps since 2010 — home of Radios de España and Asombrarse — now exploring what AI makes possible.">
   <meta property="og:title" content="34labs">
   <meta property="og:description" content="Since 2010, turning new technical possibilities into things that feel obvious in hindsight.">
   <meta property="og:url" content="https://34labs.com/">
@@ -151,6 +151,15 @@
       gap: 0.75rem;
     }
     .project-title-row .status-label { margin-left: auto; }
+    h3 .status-label.tag-inline {
+      display: inline-block;
+      vertical-align: middle;
+      margin: -0.2rem 0 0 0.55rem;
+      border: 1px solid var(--flame);
+      border-radius: 2px;
+      padding: 0.1rem 0.55rem;
+      letter-spacing: 0.12em;
+    }
 
     h3 {
       font-weight: 700;
@@ -217,6 +226,7 @@
     .meta b { font-weight: 500; color: var(--ink); }
     .band-now .meta { color: var(--now-soft); }
     .band-now .meta b { color: #ffffff; }
+    .band-now p strong { color: #ffffff; font-weight: 600; }
     .band-now p { color: var(--now-soft); }
     .band-now h3 { color: #ffffff; }
     .band-now a { color: var(--flame); text-decoration-color: rgba(255, 75, 31, 0.4); }
@@ -234,6 +244,19 @@
     }
 
     /* ---- featured (Radios de España) ---- */
+    .now-webshot { margin: 1.1rem 0 0; max-width: 37rem; }
+    .now-webshot img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.5);
+    }
+    .band-now .project + .featured {
+      margin-top: 2.75rem;
+      padding-top: 2.75rem;
+      border-top: 1px solid rgba(244, 242, 238, 0.16);
+    }
     .featured {
       display: grid;
       grid-template-columns: 1fr 230px;
@@ -368,6 +391,34 @@
     <section class="band band-now" aria-labelledby="now">
       <div class="inner">
         <h2 id="now">Now <span class="count">● on air</span></h2>
+        <article class="project">
+          <div class="project-title-row">
+            <span class="dot dot-live" aria-hidden="true"></span>
+            <h3>Asombrarse.com <span class="status-label status-live tag-inline">Beta</span></h3>
+          </div>
+          <p class="meta">since <b>2026</b> · <b>Madrid</b>, first city</p>
+          <p>Parents worry endlessly about their kids&rsquo; development and spend
+          heavily on schools and extracurriculars. Yet when it comes to the time
+          they spend together, the default is often the same park, the same plans,
+          the same routine.</p>
+          <p><strong>asombrarse.com</strong> explores how parents can take a more
+          active role in that development by making better use of the incredible
+          cultural offer for kids in big cities. It builds a hyper-local
+          understanding of what&rsquo;s happening nearby and surfaces the plans
+          worth making: experiences that surprise, inspire and help kids grow.
+          Hence the name, <em>asombrarse</em>.</p>
+          <p>Still an MVP, but already being used by parents. The next exploration
+          is how AI can turn a simple, useful list of things to do into something
+          much more valuable: a companion that gets to know your family and helps
+          you make better choices for your kids&rsquo; development.</p>
+          <nav class="links" aria-label="Asombrarse links">
+            <a href="https://asombrarse.com">asombrarse.com ↗</a>
+          </nav>
+          <figure class="now-webshot">
+            <img src="assets/images/asombrarse-web.jpg" width="1400" height="891" loading="lazy"
+                 alt="asombrarse.com: 165 planes para niños de 2 años en Madrid — cards of storytelling and music sessions with age, price and neighborhood tags.">
+          </figure>
+        </article>
         <div class="featured">
           <div class="body project">
             <div class="project-title-row">
@@ -400,15 +451,6 @@
             <h3>Real estate intelligence</h3>
             <p class="lab-question">How can small buyers and renters overcome the
             information asymmetry built into the real estate market?</p>
-          </div>
-          <span class="status-label status-lab">TBA</span>
-        </div>
-        <div class="lab-row">
-          <span class="dot dot-lab" aria-hidden="true"></span>
-          <div class="lab-body">
-            <h3>Parenting &amp; kids potential</h3>
-            <p class="lab-question">How can parents maximize their positive impact
-            on their kids&rsquo; development?</p>
           </div>
           <span class="status-label status-lab">TBA</span>
         </div>
