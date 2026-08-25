@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-08-25T00:00:00Z",
+  "title": "Design System: 34labs",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Paper", "canonical": "#ffffff", "tonalRamp": ["oklch(15% 0.002 90)", "oklch(30% 0.002 90)", "oklch(45% 0.002 90)", "oklch(60% 0.002 90)", "oklch(72% 0.002 90)", "oklch(84% 0.002 90)", "oklch(93% 0.002 90)", "oklch(100% 0 0)"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#111110", "tonalRamp": ["oklch(15% 0.003 100)", "oklch(25% 0.003 100)", "oklch(38% 0.003 100)", "oklch(52% 0.003 100)", "oklch(66% 0.003 100)", "oklch(78% 0.003 100)", "oklch(88% 0.003 100)", "oklch(96% 0.003 100)"] },
+      "ink-soft": { "role": "neutral", "displayName": "Soft Ink", "canonical": "#5f5c56", "tonalRamp": ["oklch(18% 0.01 90)", "oklch(28% 0.01 90)", "oklch(38% 0.01 90)", "oklch(48% 0.01 90)", "oklch(60% 0.01 90)", "oklch(72% 0.01 90)", "oklch(84% 0.01 90)", "oklch(94% 0.01 90)"] },
+      "rule": { "role": "neutral", "displayName": "Rule", "canonical": "#e8e6e1", "tonalRamp": ["oklch(20% 0.005 90)", "oklch(35% 0.005 90)", "oklch(50% 0.005 90)", "oklch(63% 0.005 90)", "oklch(75% 0.005 90)", "oklch(85% 0.005 90)", "oklch(92% 0.005 90)", "oklch(96% 0.005 90)"] },
+      "flame": { "role": "primary", "displayName": "Flame", "canonical": "#ff4b1f", "tonalRamp": ["oklch(20% 0.09 33)", "oklch(30% 0.13 33)", "oklch(42% 0.17 33)", "oklch(53% 0.20 33)", "oklch(65% 0.21 33)", "oklch(75% 0.15 33)", "oklch(86% 0.08 33)", "oklch(95% 0.03 33)"] },
+      "flame-text": { "role": "primary", "displayName": "Dark Flame", "canonical": "#c33a10", "tonalRamp": ["oklch(20% 0.08 35)", "oklch(30% 0.11 35)", "oklch(40% 0.14 35)", "oklch(50% 0.17 35)", "oklch(60% 0.19 35)", "oklch(72% 0.14 35)", "oklch(84% 0.08 35)", "oklch(94% 0.03 35)"] },
+      "flame-soft": { "role": "primary", "displayName": "Flame Wash", "canonical": "rgba(255, 75, 31, 0.16)", "tonalRamp": ["oklch(65% 0.21 33 / 0.9)", "oklch(65% 0.21 33 / 0.75)", "oklch(65% 0.21 33 / 0.6)", "oklch(65% 0.21 33 / 0.45)", "oklch(65% 0.21 33 / 0.32)", "oklch(65% 0.21 33 / 0.16)", "oklch(65% 0.21 33 / 0.1)", "oklch(65% 0.21 33 / 0.05)"] },
+      "now-ink": { "role": "neutral", "displayName": "Now Ink", "canonical": "#f4f2ee", "tonalRamp": ["oklch(20% 0.004 90)", "oklch(34% 0.004 90)", "oklch(48% 0.004 90)", "oklch(62% 0.004 90)", "oklch(74% 0.004 90)", "oklch(84% 0.004 90)", "oklch(92% 0.004 90)", "oklch(96.5% 0.004 90)"] },
+      "now-soft": { "role": "neutral", "displayName": "Now Soft", "canonical": "#b8b4ac", "tonalRamp": ["oklch(20% 0.008 90)", "oklch(32% 0.008 90)", "oklch(44% 0.008 90)", "oklch(56% 0.008 90)", "oklch(68% 0.008 90)", "oklch(77% 0.008 90)", "oklch(87% 0.008 90)", "oklch(95% 0.008 90)"] },
+      "lab-wash": { "role": "neutral", "displayName": "Lab Wash", "canonical": "#ededeb", "tonalRamp": ["oklch(20% 0.003 100)", "oklch(34% 0.003 100)", "oklch(48% 0.003 100)", "oklch(62% 0.003 100)", "oklch(74% 0.003 100)", "oklch(84% 0.003 100)", "oklch(94% 0.003 100)", "oklch(97% 0.003 100)"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The 34LABS wordmark only. Archivo caps at wdth 125 / 800." },
+      "headline": { "displayName": "Headline", "purpose": "Band headers (NOW / IN THE LAB / ARCHIVE); drops to 1.25rem under 40rem. Carries a mono count annotation at baseline." },
+      "title": { "displayName": "Title", "purpose": "Featured project name in the NOW band. Archivo caps at wdth 110 / 700." },
+      "title-small": { "displayName": "Title Small", "purpose": "Lab-row and archive project names — the title voice at ledger scale (1.15rem)." },
+      "body": { "displayName": "Body", "purpose": "Running copy at wdth 100; paragraphs cap at 36–37rem." },
+      "lab-question": { "displayName": "Lab Question", "purpose": "The one-line open question under each stealth project; Soft Ink, max 32rem." },
+      "smallprint": { "displayName": "Smallprint", "purpose": "Mono link rows and metadata; metadata adds tabular-nums with mono-500 ink emphasis on figures." },
+      "status-label": { "displayName": "Status Label", "purpose": "ON AIR / TBA / RETIRED annotations and headline counts; uppercase mono at 0.12em tracking." }
+    },
+    "shadows": [
+      { "name": "hero-seat", "value": "0 18px 36px rgba(0, 0, 0, 0.5)", "purpose": "Seats the featured Play Store screenshot on the black NOW band; heavy because it must read against ink." },
+      { "name": "archive-seat", "value": "0 8px 20px rgba(17, 17, 16, 0.08)", "purpose": "Whisper-light seat for archive website screenshots on white, paired with a 1px Rule border. Only images cast shadows." }
+    ],
+    "motion": [
+      { "name": "onair-pulse", "value": "onair 2.6s ease-out infinite (ring scale 0.55 → 1.5, opacity 0.9 → 0 by 70%)", "purpose": "The ON AIR dot's outward radio pulse — a 1px Flame ring pseudo-element. Reduced motion: static ring at scale 1.1 / opacity 0.5." },
+      { "name": "lab-breathe", "value": "breathe 3.4s ease-in-out infinite (opacity 0.35 → 1 → 0.35)", "purpose": "The lab dot's slow breathing. Reduced motion: static at opacity 0.8." },
+      { "name": "link-underline", "value": "text-decoration-color 180ms ease-out", "purpose": "Link underline resolves from 40% alpha to full strength on hover; text color never changes." },
+      { "name": "archive-wake", "value": "opacity 220ms ease-out", "purpose": "Archive entries rest at 0.9 opacity and resolve to 1 on hover or focus-within." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "40rem" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "link",
+      "description": "The only interactive primitive on light ground: Dark Flame text, half-strength underline resolving on hover.",
+      "html": "<a class=\"ds-link\" href=\"#\">google play ↗</a>",
+      "css": ".ds-link { font-family: 'Spline Sans Mono', 'SF Mono', Menlo, monospace; font-size: 0.8125rem; letter-spacing: 0.04em; color: #c33a10; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: rgba(195, 58, 16, 0.4); transition: text-decoration-color 180ms ease-out; } .ds-link:hover { text-decoration-color: #c33a10; } .ds-link:focus-visible { outline: 2px solid #ff4b1f; outline-offset: 3px; border-radius: 2px; }"
+    },
+    {
+      "name": "Text Link on Ink",
+      "kind": "custom",
+      "refersTo": "link-on-ink",
+      "description": "The same link inside the black NOW band: bright Flame with a 40%-alpha underline.",
+      "html": "<div class=\"ds-now-ground\"><a class=\"ds-link-now\" href=\"#\">google play ↗</a></div>",
+      "css": ".ds-now-ground { background: #111110; padding: 1.5rem; } .ds-link-now { font-family: 'Spline Sans Mono', 'SF Mono', Menlo, monospace; font-size: 0.8125rem; letter-spacing: 0.04em; color: #ff4b1f; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: rgba(255, 75, 31, 0.4); transition: text-decoration-color 180ms ease-out; } .ds-link-now:hover { text-decoration-color: #ff4b1f; } .ds-link-now:focus-visible { outline: 2px solid #ff4b1f; outline-offset: 3px; border-radius: 2px; }"
+    },
+    {
+      "name": "Status Dot — ON AIR",
+      "kind": "custom",
+      "refersTo": "status-dot",
+      "description": "The live state: solid Flame dot with a pulsing radio ring. Shown on ink as in the NOW band.",
+      "html": "<div class=\"ds-now-ground ds-dot-row\"><span class=\"ds-dot ds-dot-live\"></span><span class=\"ds-status ds-status-live\">on air</span></div>",
+      "css": ".ds-now-ground { background: #111110; padding: 1.5rem; } .ds-dot-row { display: flex; align-items: center; gap: 0.75rem; } .ds-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; position: relative; } .ds-dot-live { background: #ff4b1f; } .ds-dot-live::after { content: ''; position: absolute; inset: -4px; border-radius: 50%; border: 1px solid #ff4b1f; opacity: 0; animation: ds-onair 2.6s ease-out infinite; } @keyframes ds-onair { 0% { transform: scale(0.55); opacity: 0.9; } 70% { transform: scale(1.5); opacity: 0; } 100% { transform: scale(1.5); opacity: 0; } } .ds-status { font-family: 'Spline Sans Mono', 'SF Mono', Menlo, monospace; font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; } .ds-status-live { color: #ff4b1f; } @media (prefers-reduced-motion: reduce) { .ds-dot-live::after { animation: none; opacity: 0.5; transform: scale(1.1); } }"
+    },
+    {
+      "name": "Status Dot — LAB",
+      "kind": "custom",
+      "refersTo": "status-dot",
+      "description": "The brewing state: solid Ink dot breathing on the Lab Wash ground, with its TBA label.",
+      "html": "<div class=\"ds-lab-ground ds-dot-row\"><span class=\"ds-dot ds-dot-lab\"></span><span class=\"ds-status ds-status-lab\">TBA</span></div>",
+      "css": ".ds-lab-ground { background: #ededeb; padding: 1.5rem; } .ds-dot-row { display: flex; align-items: center; gap: 0.75rem; } .ds-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; } .ds-dot-lab { background: #111110; animation: ds-breathe 3.4s ease-in-out infinite; } @keyframes ds-breathe { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } } .ds-status { font-family: 'Spline Sans Mono', 'SF Mono', Menlo, monospace; font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; } .ds-status-lab { color: #111110; } @media (prefers-reduced-motion: reduce) { .ds-dot-lab { animation: none; opacity: 0.8; } }"
+    },
+    {
+      "name": "Status Dot — ARCHIVE",
+      "kind": "custom",
+      "refersTo": "status-dot",
+      "description": "The retired state: hollow Soft Ink outline, still, with its retired label.",
+      "html": "<div class=\"ds-dot-row\"><span class=\"ds-dot ds-dot-off\"></span><span class=\"ds-status ds-status-off\">Retired 2021</span></div>",
+      "css": ".ds-dot-row { display: flex; align-items: center; gap: 0.75rem; padding: 1.5rem; } .ds-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; } .ds-dot-off { background: transparent; border: 1.5px solid #5f5c56; opacity: 0.55; } .ds-status { font-family: 'Spline Sans Mono', 'SF Mono', Menlo, monospace; font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; } .ds-status-off { color: #5f5c56; }"
+    },
+    {
+      "name": "Band Header",
+      "kind": "nav",
+      "refersTo": "band-now",
+      "description": "A tier band's opening: 3px temperature rule, expanded-caps headline, mono count annotation at the baseline. NOW variant shown.",
+      "html": "<div class=\"ds-band-head\"><h2 class=\"ds-h2\">Now <span class=\"ds-count\">● on air</span></h2></div>",
+      "css": ".ds-band-head { background: #111110; border-top: 3px solid #ff4b1f; padding: 2rem 1.5rem; } .ds-h2 { font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-variation-settings: 'wdth' 125; text-transform: uppercase; font-size: 1.5rem; letter-spacing: 0.02em; line-height: 1.2; color: #ff4b1f; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 0; } .ds-count { font-family: 'Spline Sans Mono', 'SF Mono', Menlo, monospace; font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.12em; }"
+    },
+    {
+      "name": "Lab Row",
+      "kind": "card",
+      "refersTo": "band-lab",
+      "description": "A stealth-project ledger row on the Lab Wash: breathing dot, small title, open question, TBA label between hairlines.",
+      "html": "<div class=\"ds-lab-ground\"><div class=\"ds-lab-row\"><span class=\"ds-dot ds-dot-lab\"></span><div><h3 class=\"ds-h3-sm\">Real estate intelligence</h3><p class=\"ds-question\">How do you reduce the information asymmetry small players face?</p></div><span class=\"ds-status ds-status-lab\">TBA</span></div></div>",
+      "css": ".ds-lab-ground { background: #ededeb; padding: 1rem 1.5rem; } .ds-lab-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: start; gap: 0.75rem; padding: 1.05rem 0; border-top: 1px solid rgba(17, 17, 16, 0.18); border-bottom: 1px solid rgba(17, 17, 16, 0.18); } .ds-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; margin-top: 0.5rem; } .ds-dot-lab { background: #111110; animation: ds-breathe 3.4s ease-in-out infinite; } @keyframes ds-breathe { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } } .ds-h3-sm { font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-weight: 700; font-variation-settings: 'wdth' 110; text-transform: uppercase; font-size: 1.15rem; letter-spacing: 0.01em; line-height: 1.2; margin: 0; color: #111110; } .ds-question { color: #5f5c56; font-family: Archivo, 'Helvetica Neue', Arial, sans-serif; font-size: 0.95rem; line-height: 1.65; max-width: 32rem; margin: 0.2rem 0 0; } .ds-status { font-family: 'Spline Sans Mono', 'SF Mono', Menlo, monospace; font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; margin-top: 0.4rem; } .ds-status-lab { color: #111110; } @media (prefers-reduced-motion: reduce) { .ds-dot-lab { animation: none; opacity: 0.8; } }"
+    },
+    {
+      "name": "Metadata Line",
+      "kind": "custom",
+      "refersTo": "link",
+      "description": "The mono fact line under a project title: tabular figures, mono-500 ink emphasis, middle-dot separators.",
+      "html": "<p class=\"ds-meta\">since <b>2010</b> · <b>3M+</b> downloads · <b>4.6★</b> on Google Play</p>",
+      "css": ".ds-meta { font-family: 'Spline Sans Mono', 'SF Mono', Menlo, monospace; font-size: 0.8125rem; letter-spacing: 0.03em; color: #5f5c56; font-variant-numeric: tabular-nums; margin: 0; } .ds-meta b { font-weight: 500; color: #111110; }"
+    },
+    {
+      "name": "Archive Webshot",
+      "kind": "card",
+      "refersTo": "band-archive",
+      "description": "The archive's evidence frame: 4px radius, 1px Rule border, whisper shadow, max 380px.",
+      "html": "<figure class=\"ds-webshot\"><div class=\"ds-webshot-ph\">screenshot</div></figure>",
+      "css": ".ds-webshot { margin: 0; max-width: 380px; } .ds-webshot-ph { width: 100%; aspect-ratio: 495 / 300; display: flex; align-items: center; justify-content: center; background: #ededeb; color: #5f5c56; font-family: 'Spline Sans Mono', 'SF Mono', Menlo, monospace; font-size: 0.8125rem; border: 1px solid #e8e6e1; border-radius: 4px; box-shadow: 0 8px 20px rgba(17, 17, 16, 0.08); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Broadcast Ledger",
+    "overview": "A white-and-bold editorial page that reads like a radio station's operations log: one white sheet of paper, near-black ink, and three horizontal tier bands whose temperature tells the story — NOW inverted to black under a flame rule, LAB on a cool gray wash, ARCHIVE on plain white. The voice is industrial display type: Archivo pushed wide (variable wdth 110–125) in all-caps at weights 700–800, with Spline Sans Mono carrying every piece of smallprint — links, metadata, status labels. Body copy stays at normal width and weight; the expansion is reserved for names and section headers.\n\nOrnament is rationed to a single device: the status dot. A pulsing flame ring means ON AIR, a breathing ink dot means brewing in the lab, a hollow outlined dot means archived. Nothing else decorates — no icons, no cards, no gradients. Depth exists only where a screenshot needs to sit on the page. The one accent, flame orange, holds exactly two jobs and never a third.",
+    "keyCharacteristics": [
+      "White ground, near-black ink (#111110), one flame accent in two calibrated forms",
+      "Archivo expanded caps (wdth 110–125, weights 700–800) as the display voice; mono smallprint everywhere metadata lives",
+      "Full-bleed tier bands, each opened by a 3px top rule whose color states the tier",
+      "Status dots (pulsing / breathing / hollow) as the only ornament, with reduced-motion fallbacks",
+      "Single 47rem column; density from rhythm and rules, not boxes"
+    ],
+    "rules": [
+      { "name": "The Two-Flame Rule", "body": "Flame has exactly two jobs: bright #ff4b1f on dark ground plus dots, rules, and focus rings; darkened #c33a10 for link text on light ground. Bright flame never appears as running text on white, and no third orange exists.", "section": "colors" },
+      { "name": "The Temperature Rule", "body": "Each band's top rule states its heat: flame (#ff4b1f) over black for NOW, ink (#111110) over gray for LAB, quiet Rule gray (#e8e6e1) over white for ARCHIVE. The rule color is the tier's label before a word is read.", "section": "colors" },
+      { "name": "The Expansion-Is-Earned Rule", "body": "Variable width above 100 appears only on uppercase display elements: wdth 125 with weight 800 for wordmark and headers, wdth 110 with weight 700 for project titles. Body and mono text never stretch.", "section": "typography" },
+      { "name": "The Mono Smallprint Rule", "body": "Anything that is metadata — links, dates, counts, statuses — is set in Spline Sans Mono at 0.8125rem or below, letterspaced. Archivo never does metadata; the mono never does prose.", "section": "typography" },
+      { "name": "The Evidence-Only Shadow Rule", "body": "Only images cast shadows. No text container, band, row, or link ever gains elevation.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do reserve expanded Archivo (wdth 110–125, weights 700–800, uppercase) for names and headers; keep body at wdth 100 / 400.",
+      "Do use Dark Flame (#c33a10) for link text on white or gray, and bright Flame (#ff4b1f) only on dark ground, dots, rules, and focus rings.",
+      "Do open every tier band with a 3px top rule in that tier's temperature color.",
+      "Do set all metadata — links, dates, counts, statuses — in Spline Sans Mono at 0.8125rem or smaller, letterspaced, with tabular-nums on figures.",
+      "Do give every animated dot a static reduced-motion state that keeps the three tiers distinguishable.",
+      "Do keep prose measured: 36–37rem max-width for paragraphs, 32rem for lab questions, inside the 47rem column."
+    ],
+    "donts": [
+      "Don't put bright #ff4b1f as running text on a light ground; the darkened #c33a10 exists for that.",
+      "Don't add ornament beyond the status-dot language — no icons, badges, gradients, or decorative graphics.",
+      "Don't shadow or elevate anything that isn't an image; text sits flat on its band.",
+      "Don't round text containers or bands; radii belong to images (4px / 12px), focus rings (2px), and dots (50%) only.",
+      "Don't introduce cards or boxed containers; structure comes from full-bleed bands, hairline rules, and the grid row."
+    ]
+  }
+}
