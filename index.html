@@ -267,7 +267,7 @@
       background: #000;
       box-shadow: 0 18px 36px rgba(0, 0, 0, 0.5);
     }
-    .now-video iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .now-video video { width: 100%; height: 100%; display: block; object-fit: cover; }
 
     /* ---- lab rows ---- */
     .lab-note { color: var(--ink-soft); max-width: 36rem; margin-bottom: 1.75rem; }
@@ -354,7 +354,7 @@
   STORY: a peer or recruiter learns in under a minute that Toni has shipped real things
   since 2010 and is still building; they leave via Play, GitHub, or email.
   FIRST VIEWPORT: ARCHIVO-caps wordmark + three short bio lines, mono link row, then the
-  black NOW band opening with Radios de España — facts over an embedded YouTube walkthrough,
+  black NOW band opening with Radios de España — facts over a self-hosted promo video,
   ON AIR pulsing flame.
   FORM: canon (white & bold editorial, user-chosen), type variant C (Archivo) and palette 3
   (black NOW + flame) user-picked from rendered options; seed key ec76d436.
@@ -428,10 +428,11 @@
               <a href="https://play.google.com/store/apps/details?id=es.androideapp.radioEsp">google play ↗</a>
             </nav>
             <figure class="now-video">
-              <iframe src="https://www.youtube-nocookie.com/embed/9O1l3LUOQv4?rel=0"
-                      title="Radios de España 2026" loading="lazy"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <video controls preload="none" playsinline width="1280" height="720"
+                     poster="assets/images/rde-promo-poster.jpg"
+                     aria-label="Radios de España promo video">
+                <source src="assets/video/radios-de-espana.mp4" type="video/mp4">
+              </video>
             </figure>
           </div>
         </div>

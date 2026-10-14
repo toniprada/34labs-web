@@ -217,7 +217,7 @@ Full-bleed sections, each opened by a 3px top rule (see The Temperature Rule):
 Mono 0.8125rem, +0.03em, Soft Ink (Now Soft inside NOW), `tabular-nums`; hard figures (`3M+`, `2010`, `4.6★`) bolded to mono-500 in Ink (pure white in NOW). Facts separated by ` · `.
 
 ### Featured Evidence
-NOW band evidence sits under the project story at max 37rem, 12px radius, heavy hero-seat shadow: a web screenshot for Asombrarse, a 16:9 YouTube embed (`now-video`, youtube-nocookie) for Radios de España. Archive evidence uses the smaller `webshot` frame — max 380px, 4px radius, 1px Rule border, whisper shadow.
+NOW band evidence sits under the project story at max 37rem, 12px radius, heavy hero-seat shadow: a web screenshot for Asombrarse, a self-hosted 16:9 promo video (`now-video`, 720p H.264 with poster, `preload="none"`) for Radios de España. Archive evidence uses the smaller `webshot` frame — max 380px, 4px radius, 1px Rule border, whisper shadow.
 
 ## Do's and Don'ts
 
