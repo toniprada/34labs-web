@@ -171,14 +171,14 @@ An achromatic paper-and-ink ground with one flame accent that changes form depen
 
 One centered column, `max-width: 47rem`, with 1.5rem side padding (`.inner`), running through full-bleed horizontal bands. The masthead sits on paper at 4.5rem top / 4rem bottom padding; each band pads 3.25rem top / 3.75rem bottom (2.5rem / 3rem under the single 40rem breakpoint; masthead drops to 3rem / 3rem). Band headers carry 2rem bottom margin.
 
-Rows are grids, not cards: `auto minmax(0, 1fr) auto` places dot, content, and status label on one line (title rows center-aligned, lab rows top-aligned with the dot nudged 0.5rem down). The NOW band's featured layout is a `1fr 230px` two-column grid with 2.75rem gap — facts left, phone shot right — collapsing to a single column with the shot capped at 260px on mobile. Lab rows stack with 1.05rem vertical padding between 1px rgba(17, 17, 16, 0.18) rules; archive projects separate by 2.25rem margin + 2.25rem padding over a 1px Rule hairline. Link rows are flex with 1.4–1.5rem gaps, wrapping.
+Rows are grids, not cards: `auto minmax(0, 1fr) auto` places dot, content, and status label on one line (title rows center-aligned, lab rows top-aligned with the dot nudged 0.5rem down). NOW band entries are single-column: story, links, then the evidence (screenshot or video) below at max 37rem. Lab rows stack with 1.05rem vertical padding between 1px rgba(17, 17, 16, 0.18) rules; archive projects separate by 2.25rem margin + 2.25rem padding over a 1px Rule hairline. Link rows are flex with 1.4–1.5rem gaps, wrapping.
 
 ## Elevation & Depth
 
 Flat by conviction. Bands are flat fills; rows are divided by hairlines, never lifted. Shadows exist solely to seat photographic evidence — screenshots — on the page, and their weight is tuned to the ground beneath them.
 
 ### Shadow Vocabulary
-- **Hero seat** (`box-shadow: 0 18px 36px rgba(0, 0, 0, 0.5)`): the featured Play Store shot inside the black NOW band; heavy because it must read against ink.
+- **Hero seat** (`box-shadow: 0 18px 36px rgba(0, 0, 0, 0.5)`): the screenshot and video frames inside the black NOW band; heavy because it must read against ink.
 - **Archive seat** (`box-shadow: 0 8px 20px rgba(17, 17, 16, 0.08)`): archive website screenshots on white; whisper-light, paired with a 1px Rule border.
 
 ### Named Rules
@@ -186,7 +186,7 @@ Flat by conviction. Bands are flat fills; rows are divided by hairlines, never l
 
 ## Shapes
 
-Squared editorial geometry with three small radii and one circle. Text and bands have no radius at all; band edges are hard 3px rules. Images round gently — 12px on the featured hero shot, 4px on archive screenshots (plus a 1px Rule border). The focus ring rounds at 2px. The only circle is the 10px status dot (border-radius 50%), hollow variants drawn with a 1.5px Soft Ink border. Underlines are 1px with 3px offset.
+Squared editorial geometry with three small radii and one circle. Text and bands have no radius at all; band edges are hard 3px rules. Images round gently — 12px on NOW band screenshots and the video frame, 4px on archive screenshots (plus a 1px Rule border). The focus ring rounds at 2px. The only circle is the 10px status dot (border-radius 50%), hollow variants drawn with a 1.5px Soft Ink border. Underlines are 1px with 3px offset.
 
 ## Components
 
@@ -217,7 +217,7 @@ Full-bleed sections, each opened by a 3px top rule (see The Temperature Rule):
 Mono 0.8125rem, +0.03em, Soft Ink (Now Soft inside NOW), `tabular-nums`; hard figures (`3M+`, `2010`, `4.6★`) bolded to mono-500 in Ink (pure white in NOW). Facts separated by ` · `.
 
 ### Featured Evidence
-The NOW band's `1fr 230px` grid: project story left, phone screenshot right at 12px radius under the heavy hero-seat shadow. Archive evidence uses the smaller `webshot` frame — max 380px, 4px radius, 1px Rule border, whisper shadow.
+NOW band evidence sits under the project story at max 37rem, 12px radius, heavy hero-seat shadow: a web screenshot for Asombrarse, a 16:9 YouTube embed (`now-video`, youtube-nocookie) for Radios de España. Archive evidence uses the smaller `webshot` frame — max 380px, 4px radius, 1px Rule border, whisper shadow.
 
 ## Do's and Don'ts
 

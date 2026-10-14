@@ -257,21 +257,17 @@
       padding-top: 2.75rem;
       border-top: 1px solid rgba(244, 242, 238, 0.16);
     }
-    .featured {
-      display: grid;
-      grid-template-columns: 1fr 230px;
-      gap: 2.75rem;
-      align-items: center;
-    }
     .featured .body { display: flex; flex-direction: column; gap: 0.5rem; }
-    .featured .shot { margin: 0; }
-    .featured .shot img {
-      width: 100%;
-      height: auto;
-      display: block;
+    .now-video {
+      margin: 1.1rem 0 0;
+      max-width: 37rem;
+      aspect-ratio: 16 / 9;
       border-radius: 12px;
+      overflow: hidden;
+      background: #000;
       box-shadow: 0 18px 36px rgba(0, 0, 0, 0.5);
     }
+    .now-video iframe { width: 100%; height: 100%; border: 0; display: block; }
 
     /* ---- lab rows ---- */
     .lab-note { color: var(--ink-soft); max-width: 36rem; margin-bottom: 1.75rem; }
@@ -340,8 +336,6 @@
       .masthead { padding: 3rem 0 3rem; }
       .band { padding: 2.5rem 0 3rem; }
       h2 { font-size: 1.25rem; }
-      .featured { grid-template-columns: 1fr; gap: 2rem; }
-      .featured .shot { max-width: 260px; margin: 0 auto; width: 100%; }
       .archive .webshot { margin-left: auto; margin-right: auto; }
     }
   </style>
@@ -360,7 +354,7 @@
   STORY: a peer or recruiter learns in under a minute that Toni has shipped real things
   since 2010 and is still building; they leave via Play, GitHub, or email.
   FIRST VIEWPORT: ARCHIVO-caps wordmark + three short bio lines, mono link row, then the
-  black NOW band opening with Radios de España — facts left, Play Store hero shot right,
+  black NOW band opening with Radios de España — facts over an embedded YouTube walkthrough,
   ON AIR pulsing flame.
   FORM: canon (white & bold editorial, user-chosen), type variant C (Archivo) and palette 3
   (black NOW + flame) user-picked from rendered options; seed key ec76d436.
@@ -433,11 +427,13 @@
             <nav class="links" aria-label="Radios de España links">
               <a href="https://play.google.com/store/apps/details?id=es.androideapp.radioEsp">google play ↗</a>
             </nav>
+            <figure class="now-video">
+              <iframe src="https://www.youtube-nocookie.com/embed/9O1l3LUOQv4?rel=0"
+                      title="Radios de España 2026" loading="lazy"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </figure>
           </div>
-          <figure class="shot">
-            <img src="assets/images/rde-play.png" width="405" height="720"
-                 alt="Radios de España Play Store screenshot: 'todas las emisoras ¡y gratis!' over the app's station list — Cadena 100, Cope, Dial, SER.">
-          </figure>
         </div>
       </div>
     </section>
