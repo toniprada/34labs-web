@@ -25,6 +25,8 @@ Link to privacy policy of third party service providers used by the app
 
 We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
 
+In addition, when the app downloads the programme guide, our own server, hosted on Google Cloud in Belgium, records the IP address, the app and Android versions, the date and time, the file requested and the result of each request. We use this data only for security and to prevent abuse, and we delete it after 90 days. It does not include which station you listen to.
+
 ## Cookies
 
 Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.

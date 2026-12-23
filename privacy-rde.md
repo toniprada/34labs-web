@@ -27,6 +27,8 @@ Enlace a la política de privacidad de los proveedores de servicios de terceros 
 
 Queremos informarle que siempre que usted utiliza nuestro Servicio, en caso de un error en la aplicación, recogemos datos e información (a través de productos de terceros) en su teléfono (Log Data o Datos de Registro). Estos datos de registro pueden incluir información como la dirección del Protocolo de Internet ("IP") de su dispositivo, el nombre del dispositivo, la versión del sistema operativo, la configuración de la aplicación cuando utiliza nuestro Servicio, la hora y la fecha de su uso del Servicio y otras estadísticas.
 
+Además, cuando la aplicación descarga la guía de programación, nuestro propio servidor, alojado en Google Cloud en Bélgica, guarda la dirección IP, la versión de la aplicación y de Android, la fecha y la hora, el archivo solicitado y el resultado de cada petición. Usamos estos datos solo por seguridad y para evitar abusos, y los eliminamos después de 90 días. No incluyen qué emisora escucha.
+
 ## Cookies
 
 Las cookies son archivos con una pequeña cantidad de datos que se utilizan comúnmente como identificadores únicos anónimos. Se envían a su navegador desde los sitios web que visita y se almacenan en la memoria interna de su dispositivo.
