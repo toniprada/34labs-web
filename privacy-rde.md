@@ -39,7 +39,7 @@ Estos datos se asocian a un código aleatorio, sin su nombre ni su cuenta. No gu
 
 Guardamos ese código y su elección en la copia de seguridad de Google de su dispositivo, para conservarlos si reinstala la aplicación o cambia de teléfono.
 
-Los conservamos hasta que desactive la opción o pulse «Borrar mis datos» en los ajustes. Desinstalar la aplicación no los borra. Las copias de seguridad se eliminan a los 30 días y, durante 14 meses, conservamos una huella del código borrado solo para no volver a aceptarlo.
+Conservamos lo que escucha hasta que desactive la opción o pulse «Borrar mis datos» en los ajustes. Desinstalar la aplicación no lo borra. Las copias de seguridad de nuestro servidor se eliminan a los 30 días y, durante 14 meses, conservamos una huella del código borrado solo para no volver a aceptarlo.
 
 Firebase Analytics y Firebase Performance, de Google, también pueden recibir qué emisoras escucha y busca. Con la opción desactivada dejan de recibirlo, y lo que ya tenían se elimina en un máximo de 14 meses.
 

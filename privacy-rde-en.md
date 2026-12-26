@@ -37,7 +37,7 @@ This data is linked to a random code, without your name or your account. We don'
 
 We keep that code and your choice in your device's Google backup, so that they are not lost if you reinstall the app or change phones.
 
-We keep it until you turn the setting off or tap “Borrar mis datos” (Delete my data) in the settings. Uninstalling the app does not delete it. Backups are removed after 30 days and, for 14 months, we keep a fingerprint of the deleted code only so that we don't accept it again.
+We keep what you listen to until you turn the setting off or tap “Borrar mis datos” (Delete my data) in the settings. Uninstalling the app does not delete it. Our server's backups are removed after 30 days and, for 14 months, we keep a fingerprint of the deleted code only so that we don't accept it again.
 
 Google's Firebase Analytics and Firebase Performance may also receive which stations you listen to and search for. With the setting off they no longer receive it, and what they already had is deleted within 14 months.
 
