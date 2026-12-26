@@ -37,6 +37,8 @@ Si la opción «Recordar lo que escucho» está activada en los ajustes de la ap
 
 Estos datos se asocian a un código aleatorio, sin su nombre ni su cuenta. No guardamos con ellos su ubicación, su dirección IP ni su identificador de publicidad. Los usamos para mejorar la aplicación y ofrecerle funciones basadas en lo que escucha, como recordatorios, y nos basamos en nuestro interés legítimo en hacerlo. No los vendemos ni los cedemos. Se alojan en la Unión Europea, en Google Cloud.
 
+Guardamos ese código y su elección en la copia de seguridad de Google de su dispositivo, para conservarlos si reinstala la aplicación o cambia de teléfono.
+
 Los conservamos hasta que desactive la opción o pulse «Borrar mis datos» en los ajustes. Desinstalar la aplicación no los borra. Las copias de seguridad se eliminan a los 30 días y, durante 14 meses, conservamos una huella del código borrado solo para no volver a aceptarlo.
 
 Firebase Analytics y Firebase Performance, de Google, también pueden recibir qué emisoras escucha y busca. Con la opción desactivada dejan de recibirlo, y lo que ya tenían se elimina en un máximo de 14 meses.

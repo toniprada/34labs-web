@@ -35,6 +35,8 @@ If “Recordar lo que escucho” (Remember what I listen to) is on in the app's 
 
 This data is linked to a random code, without your name or your account. We don't keep your location, IP address or advertising ID with it. We use it to improve the app and to offer you features based on what you listen to, such as reminders, and we rely on our legitimate interest in doing so. We don't sell it or hand it over. It is hosted in the European Union, on Google Cloud.
 
+We keep that code and your choice in your device's Google backup, so that they are not lost if you reinstall the app or change phones.
+
 We keep it until you turn the setting off or tap “Borrar mis datos” (Delete my data) in the settings. Uninstalling the app does not delete it. Backups are removed after 30 days and, for 14 months, we keep a fingerprint of the deleted code only so that we don't accept it again.
 
 Google's Firebase Analytics and Firebase Performance may also receive which stations you listen to and search for. With the setting off they no longer receive it, and what they already had is deleted within 14 months.
