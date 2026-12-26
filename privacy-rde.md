@@ -22,12 +22,26 @@ Enlace a la política de privacidad de los proveedores de servicios de terceros 
 - [AdMob](https://support.google.com/admob/answer/6128543)
 - [Firebase Analytics](https://firebase.google.com/policies/analytics)
 - [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
+- [Firebase Performance y Remote Config](https://firebase.google.com/support/privacy)
+- [RevenueCat](https://www.revenuecat.com/privacy)
 
 ## Datos de registro
 
 Queremos informarle que siempre que usted utiliza nuestro Servicio, en caso de un error en la aplicación, recogemos datos e información (a través de productos de terceros) en su teléfono (Log Data o Datos de Registro). Estos datos de registro pueden incluir información como la dirección del Protocolo de Internet ("IP") de su dispositivo, el nombre del dispositivo, la versión del sistema operativo, la configuración de la aplicación cuando utiliza nuestro Servicio, la hora y la fecha de su uso del Servicio y otras estadísticas.
 
-Además, cuando la aplicación descarga la guía de programación, nuestro propio servidor, alojado en Google Cloud en Bélgica, guarda la dirección IP, la versión de la aplicación y de Android, la fecha y la hora, el archivo solicitado y el resultado de cada petición. Usamos estos datos solo por seguridad y para evitar abusos, y los eliminamos después de 90 días. No incluyen qué emisora escucha.
+Además, cuando la aplicación descarga la guía de programación, nuestro propio servidor, alojado en Google Cloud en Bélgica, guarda la dirección IP, la versión de la aplicación y de Android, la fecha y la hora, el archivo solicitado y el resultado de cada petición. Usamos estos datos solo por seguridad y para evitar abusos, y los eliminamos después de 90 días. Este registro de la guía no incluye qué emisora escucha.
+
+## Lo que escucha
+
+Si la opción «Recordar lo que escucho» está activada en los ajustes de la aplicación, guardamos qué emisoras escucha, cuándo y desde qué parte de la aplicación, junto con datos técnicos como la versión, la zona horaria y los errores. La opción viene activada y puede desactivarla cuando quiera.
+
+Estos datos se asocian a un código aleatorio, sin su nombre ni su cuenta. No guardamos con ellos su ubicación, su dirección IP ni su identificador de publicidad. Los usamos para mejorar la aplicación y ofrecerle funciones basadas en lo que escucha, como recordatorios, y nos basamos en nuestro interés legítimo en hacerlo. No los vendemos ni los cedemos. Se alojan en la Unión Europea, en Google Cloud.
+
+Los conservamos hasta que desactive la opción o pulse «Borrar mis datos» en los ajustes. Desinstalar la aplicación no los borra. Las copias de seguridad se eliminan a los 30 días y, durante 14 meses, conservamos una huella del código borrado solo para no volver a aceptarlo.
+
+Firebase Analytics y Firebase Performance, de Google, también pueden recibir qué emisoras escucha y busca. Con la opción desactivada dejan de recibirlo, y lo que ya tenían se elimina en un máximo de 14 meses.
+
+Puede ejercer sus derechos de acceso, rectificación, supresión y oposición en gdpr@34labs.com, y reclamar ante la Agencia Española de Protección de Datos ([aepd.es](https://www.aepd.es)). Como los datos no están asociados a su nombre, es posible que no podamos encontrarlos a partir de un correo; borrarlos desde la aplicación funciona siempre.
 
 ## Cookies
 

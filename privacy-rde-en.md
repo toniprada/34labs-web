@@ -20,12 +20,26 @@ Link to privacy policy of third party service providers used by the app
 - [AdMob](https://support.google.com/admob/answer/6128543)
 - [Firebase Analytics](https://firebase.google.com/policies/analytics)
 - [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
+- [Firebase Performance and Remote Config](https://firebase.google.com/support/privacy)
+- [RevenueCat](https://www.revenuecat.com/privacy)
 
 ## Log Data
 
 We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
 
-In addition, when the app downloads the programme guide, our own server, hosted on Google Cloud in Belgium, records the IP address, the app and Android versions, the date and time, the file requested and the result of each request. We use this data only for security and to prevent abuse, and we delete it after 90 days. It does not include which station you listen to.
+In addition, when the app downloads the programme guide, our own server, hosted on Google Cloud in Belgium, records the IP address, the app and Android versions, the date and time, the file requested and the result of each request. We use this data only for security and to prevent abuse, and we delete it after 90 days. This guide log does not include which station you listen to.
+
+## What You Listen To
+
+If “Recordar lo que escucho” (Remember what I listen to) is on in the app's settings, we keep which stations you listen to, when, and from which part of the app, together with technical data such as the version, the time zone and errors. The setting is on by default and you can turn it off at any time.
+
+This data is linked to a random code, without your name or your account. We don't keep your location, IP address or advertising ID with it. We use it to improve the app and to offer you features based on what you listen to, such as reminders, and we rely on our legitimate interest in doing so. We don't sell it or hand it over. It is hosted in the European Union, on Google Cloud.
+
+We keep it until you turn the setting off or tap “Borrar mis datos” (Delete my data) in the settings. Uninstalling the app does not delete it. Backups are removed after 30 days and, for 14 months, we keep a fingerprint of the deleted code only so that we don't accept it again.
+
+Google's Firebase Analytics and Firebase Performance may also receive which stations you listen to and search for. With the setting off they no longer receive it, and what they already had is deleted within 14 months.
+
+You can exercise your rights of access, correction, deletion and objection at gdpr@34labs.com, and complain to the Spanish Data Protection Agency ([aepd.es](https://www.aepd.es)). Because the data is not linked to your name, we may be unable to find it from an email; deleting it from the app always works.
 
 ## Cookies
 
