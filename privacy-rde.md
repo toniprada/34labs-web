@@ -20,6 +20,8 @@ Enlace a la política de privacidad de los proveedores de servicios de terceros 
 
 - [Servicios de Google Play](https://policies.google.com/privacy)
 - [AdMob](https://support.google.com/admob/answer/6128543)
+- [Equativ](https://privacy.equativ.com/ssp-ads-end-users-privacy-policy/) (anuncios)
+- [Magnite](https://www.magnite.com/legal/advertising-platform-privacy-policy/) (anuncios)
 - [Firebase Analytics](https://firebase.google.com/policies/analytics)
 - [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
 - [Firebase Performance y Remote Config](https://firebase.google.com/support/privacy)
