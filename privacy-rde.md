@@ -31,13 +31,13 @@ Enlace a la política de privacidad de los proveedores de servicios de terceros 
 
 Queremos informarle que siempre que usted utiliza nuestro Servicio, en caso de un error en la aplicación, recogemos datos e información (a través de productos de terceros) en su teléfono (Log Data o Datos de Registro). Estos datos de registro pueden incluir información como la dirección del Protocolo de Internet ("IP") de su dispositivo, el nombre del dispositivo, la versión del sistema operativo, la configuración de la aplicación cuando utiliza nuestro Servicio, la hora y la fecha de su uso del Servicio y otras estadísticas.
 
-Además, cuando la aplicación descarga la guía de programación, nuestro propio servidor, alojado en Google Cloud en Bélgica, guarda la dirección IP, la versión de la aplicación y de Android, la fecha y la hora, el archivo solicitado y el resultado de cada petición. Usamos estos datos solo por seguridad y para evitar abusos, y los eliminamos después de 90 días. Este registro de la guía no incluye qué emisora escucha.
+Además, cuando la aplicación descarga la guía de programación, nuestro propio servidor, alojado en la Unión Europea, guarda la dirección IP, la versión de la aplicación y de Android, la fecha y la hora, el archivo solicitado y el resultado de cada petición. Usamos estos datos solo por seguridad y para evitar abusos, y los eliminamos después de 90 días. Este registro de la guía no incluye qué emisora escucha.
 
 ## Lo que escucha
 
 Si la opción «Recordar lo que escucho» está activada en los ajustes de la aplicación, guardamos qué emisoras escucha, cuándo y desde qué parte de la aplicación, junto con datos técnicos como la versión, la zona horaria y los errores. La opción viene activada y puede desactivarla cuando quiera.
 
-Estos datos se asocian a un código aleatorio, sin su nombre ni su cuenta. No guardamos con ellos su ubicación, su dirección IP ni su identificador de publicidad. Los usamos para mejorar la aplicación y ofrecerle funciones basadas en lo que escucha, como recordatorios, y nos basamos en nuestro interés legítimo en hacerlo. No los vendemos ni los cedemos. Se alojan en la Unión Europea, en Google Cloud.
+Estos datos se asocian a un código aleatorio, sin su nombre ni su cuenta. No guardamos con ellos su ubicación, su dirección IP ni su identificador de publicidad. Los usamos para mejorar la aplicación y ofrecerle funciones basadas en lo que escucha, como recordatorios, y nos basamos en nuestro interés legítimo en hacerlo. No los vendemos ni los cedemos. Se alojan en la Unión Europea.
 
 Guardamos ese código y su elección en la copia de seguridad de Google de su dispositivo, para conservarlos si reinstala la aplicación o cambia de teléfono.
 
@@ -47,9 +47,9 @@ Firebase Analytics y Firebase Performance, de Google, también pueden recibir qu
 
 Puede ejercer sus derechos de acceso, rectificación, supresión y oposición en gdpr@34labs.com, y reclamar ante la Agencia Española de Protección de Datos ([aepd.es](https://www.aepd.es)). Como los datos no están asociados a su nombre, es posible que no podamos encontrarlos a partir de un correo; borrarlos desde la aplicación funciona siempre.
 
-## Carátulas de las canciones
+## Canciones y carátulas
 
-Cuando abre el reproductor de una emisora, la aplicación puede pedir las últimas canciones de esa emisora y sus carátulas al servicio que emite su señal, por ejemplo Triton Digital, o a la propia emisora. Estos reciben su dirección IP, la versión de la aplicación y la emisora o la carátula solicitada. Nosotros no recibimos esta información.
+Cuando abre el reproductor, la aplicación puede mostrar la canción que suena y su carátula. Para ello se conecta con la emisora o con los proveedores que emiten su señal, que reciben su dirección IP, la versión de la aplicación y los datos necesarios para responder. Nosotros no recibimos estas peticiones.
 
 ## Cookies
 

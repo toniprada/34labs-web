@@ -29,13 +29,13 @@ Link to privacy policy of third party service providers used by the app
 
 We want to inform you that whenever you use our Service, in a case of an error in the app we collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing our Service, the time and date of your use of the Service, and other statistics.
 
-In addition, when the app downloads the programme guide, our own server, hosted on Google Cloud in Belgium, records the IP address, the app and Android versions, the date and time, the file requested and the result of each request. We use this data only for security and to prevent abuse, and we delete it after 90 days. This guide log does not include which station you listen to.
+In addition, when the app downloads the programme guide, our own server, hosted in the European Union, records the IP address, the app and Android versions, the date and time, the file requested and the result of each request. We use this data only for security and to prevent abuse, and we delete it after 90 days. This guide log does not include which station you listen to.
 
 ## What You Listen To
 
 If “Recordar lo que escucho” (Remember what I listen to) is on in the app's settings, we keep which stations you listen to, when, and from which part of the app, together with technical data such as the version, the time zone and errors. The setting is on by default and you can turn it off at any time.
 
-This data is linked to a random code, without your name or your account. We don't keep your location, IP address or advertising ID with it. We use it to improve the app and to offer you features based on what you listen to, such as reminders, and we rely on our legitimate interest in doing so. We don't sell it or hand it over. It is hosted in the European Union, on Google Cloud.
+This data is linked to a random code, without your name or your account. We don't keep your location, IP address or advertising ID with it. We use it to improve the app and to offer you features based on what you listen to, such as reminders, and we rely on our legitimate interest in doing so. We don't sell it or hand it over. It is hosted in the European Union.
 
 We keep that code and your choice in your device's Google backup, so that they are not lost if you reinstall the app or change phones.
 
@@ -45,9 +45,9 @@ Google's Firebase Analytics and Firebase Performance may also receive which stat
 
 You can exercise your rights of access, correction, deletion and objection at gdpr@34labs.com, and complain to the Spanish Data Protection Agency ([aepd.es](https://www.aepd.es)). Because the data is not linked to your name, we may be unable to find it from an email; deleting it from the app always works.
 
-## Song Covers
+## Songs and Covers
 
-When you open the player of a station, the app may ask the service that broadcasts its stream, for example Triton Digital, or the station itself, for its last songs and their covers. They receive your IP address, the app version, and the station or the cover requested. We do not receive this information.
+When you open the player, the app may show the song that is playing and its cover. To do so it connects to the station or to the providers that broadcast its stream, which receive your IP address, the app version and the data needed to answer. We do not receive these requests.
 
 ## Cookies
 
