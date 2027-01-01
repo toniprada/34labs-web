@@ -45,6 +45,10 @@ Google's Firebase Analytics and Firebase Performance may also receive which stat
 
 You can exercise your rights of access, correction, deletion and objection at gdpr@34labs.com, and complain to the Spanish Data Protection Agency ([aepd.es](https://www.aepd.es)). Because the data is not linked to your name, we may be unable to find it from an email; deleting it from the app always works.
 
+## Song Covers
+
+When you open the player of a station, the app may ask the service that broadcasts its stream, for example Triton Digital, or the station itself, for its last songs and their covers. They receive your IP address, the app version, and the station or the cover requested. We do not receive this information.
+
 ## Cookies
 
 Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.

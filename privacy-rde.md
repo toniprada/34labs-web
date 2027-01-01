@@ -47,6 +47,10 @@ Firebase Analytics y Firebase Performance, de Google, también pueden recibir qu
 
 Puede ejercer sus derechos de acceso, rectificación, supresión y oposición en gdpr@34labs.com, y reclamar ante la Agencia Española de Protección de Datos ([aepd.es](https://www.aepd.es)). Como los datos no están asociados a su nombre, es posible que no podamos encontrarlos a partir de un correo; borrarlos desde la aplicación funciona siempre.
 
+## Carátulas de las canciones
+
+Cuando abre el reproductor de una emisora, la aplicación puede pedir las últimas canciones de esa emisora y sus carátulas al servicio que emite su señal, por ejemplo Triton Digital, o a la propia emisora. Estos reciben su dirección IP, la versión de la aplicación y la emisora o la carátula solicitada. Nosotros no recibimos esta información.
+
 ## Cookies
 
 Las cookies son archivos con una pequeña cantidad de datos que se utilizan comúnmente como identificadores únicos anónimos. Se envían a su navegador desde los sitios web que visita y se almacenan en la memoria interna de su dispositivo.
